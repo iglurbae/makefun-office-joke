@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1/iglurbae/makefun-office-joke/rank.svg)](https://make.fun/bounty/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-one-line-office-joke-laugh-off-6a6d93c1)
 [![reward](https://make.fun/badge/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1/iglurbae/makefun-office-joke/reward.svg)](https://make.fun/bounty/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-one-line-office-joke-laugh-off-6a6d93c1)
 
-A tiny program that writes one original office joke to entry.txt for the make.fun One-Line Office Joke Laugh-Off bounty.
+A tiny program that writes one original office joke to entry.txt for the make.fun One-Line Office Joke Laugh-Off bounty: "Our standup is fifteen minutes long, which is exactly how long it takes everyone to say \"no blockers\" while standing next to the person blocking them."
 
 ## Run it
 
